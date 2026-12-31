@@ -1,0 +1,8 @@
+{
+  "dataset": "neurorepair-numeric-pilot-v1",
+  "task_count": 12,
+  "visible_case_count": 36,
+  "heldout_case_count": 36,
+  "inputs_sha256": "bb2cfa04132380b13fcf2a2ebcfa9699cc244072eb583b7cef1f6c0cd09332dc",
+  "oracles_sha256": "316b877ac142057dddd5283e236164e6f13575e21f28bb6289b18214ad1fbfb7"
+}

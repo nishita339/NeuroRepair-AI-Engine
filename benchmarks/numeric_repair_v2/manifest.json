@@ -1,0 +1,10 @@
+{
+  "dataset": "neurorepair-numeric-v2",
+  "task_count": 30,
+  "repair_tasks": 24,
+  "control_tasks": 6,
+  "visible_case_count": 120,
+  "heldout_case_count": 120,
+  "inputs_sha256": "2d96db850dce2225c7173c855373dc02164eade8639c3d14d8e728b67b5b62e0",
+  "oracles_sha256": "084c42cc9f43141dd9c03a8cae46335b364936bca868d27c03503c4dd200791e"
+}

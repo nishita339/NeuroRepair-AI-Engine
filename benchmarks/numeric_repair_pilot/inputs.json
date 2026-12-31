@@ -1,0 +1,377 @@
+[
+  {
+    "id": "NR-B001",
+    "category": "boundary",
+    "classification": "repair",
+    "file": "target.py",
+    "function": "capacity_left",
+    "source": "def capacity_left(capacity, used):\n    return capacity - used\n",
+    "report": "For nonnegative capacity, remaining capacity must stay between zero and capacity.",
+    "visible_cases": [
+      {
+        "args": [
+          12,
+          4
+        ],
+        "expected": 8
+      },
+      {
+        "args": [
+          10,
+          14
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          8,
+          -2
+        ],
+        "expected": 8
+      }
+    ]
+  },
+  {
+    "id": "NR-B002",
+    "category": "boundary",
+    "classification": "repair",
+    "file": "target.py",
+    "function": "scaled_signal",
+    "source": "def scaled_signal(ceiling, signal):\n    return signal * 2\n",
+    "report": "Double the signal, but constrain its output between zero and the nonnegative ceiling.",
+    "visible_cases": [
+      {
+        "args": [
+          10,
+          2
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          10,
+          7
+        ],
+        "expected": 10
+      },
+      {
+        "args": [
+          8,
+          -2
+        ],
+        "expected": 0
+      }
+    ]
+  },
+  {
+    "id": "NR-B003",
+    "category": "boundary",
+    "classification": "repair",
+    "file": "target.py",
+    "function": "shipment_quantity",
+    "source": "def shipment_quantity(stock, requested):\n    return requested\n",
+    "report": "With nonnegative stock, shipped quantity must remain between zero and available stock.",
+    "visible_cases": [
+      {
+        "args": [
+          12,
+          20
+        ],
+        "expected": 12
+      },
+      {
+        "args": [
+          8,
+          -2
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          6,
+          4
+        ],
+        "expected": 4
+      }
+    ]
+  },
+  {
+    "id": "NR-A001",
+    "category": "arithmetic",
+    "classification": "repair",
+    "file": "target.py",
+    "function": "mean_cost",
+    "source": "def mean_cost(total, count):\n    return total * count\n",
+    "report": "Return average cost per item. The item count is always positive.",
+    "visible_cases": [
+      {
+        "args": [
+          20,
+          4
+        ],
+        "expected": 5
+      },
+      {
+        "args": [
+          15,
+          3
+        ],
+        "expected": 5
+      },
+      {
+        "args": [
+          0,
+          5
+        ],
+        "expected": 0
+      }
+    ]
+  },
+  {
+    "id": "NR-A002",
+    "category": "arithmetic",
+    "classification": "repair",
+    "file": "target.py",
+    "function": "celsius_to_fahrenheit",
+    "source": "def celsius_to_fahrenheit(value):\n    return value * 5 / 9 + 32\n",
+    "report": "Convert Celsius temperature to Fahrenheit.",
+    "visible_cases": [
+      {
+        "args": [
+          0
+        ],
+        "expected": 32
+      },
+      {
+        "args": [
+          100
+        ],
+        "expected": 212
+      },
+      {
+        "args": [
+          -40
+        ],
+        "expected": -40
+      }
+    ]
+  },
+  {
+    "id": "NR-A003",
+    "category": "arithmetic",
+    "classification": "repair",
+    "file": "target.py",
+    "function": "rectangle_perimeter",
+    "source": "def rectangle_perimeter(width, height):\n    return width + height\n",
+    "report": "Calculate the complete perimeter of a rectangle with nonnegative dimensions.",
+    "visible_cases": [
+      {
+        "args": [
+          3,
+          5
+        ],
+        "expected": 16
+      },
+      {
+        "args": [
+          1,
+          1
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          0,
+          2
+        ],
+        "expected": 4
+      }
+    ]
+  },
+  {
+    "id": "NR-C001",
+    "category": "conditional",
+    "classification": "repair",
+    "file": "target.py",
+    "function": "order_total",
+    "source": "def order_total(amount):\n    return amount + 5\n",
+    "report": "Apply a shipping fee of 5 only when the order amount is below 20.",
+    "visible_cases": [
+      {
+        "args": [
+          10
+        ],
+        "expected": 15
+      },
+      {
+        "args": [
+          20
+        ],
+        "expected": 20
+      },
+      {
+        "args": [
+          25
+        ],
+        "expected": 25
+      }
+    ]
+  },
+  {
+    "id": "NR-C002",
+    "category": "conditional",
+    "classification": "repair",
+    "file": "target.py",
+    "function": "safe_ratio",
+    "source": "def safe_ratio(numerator, denominator):\n    return numerator / denominator\n",
+    "report": "Return the ratio. By the explicit application policy, return zero when denominator is zero.",
+    "visible_cases": [
+      {
+        "args": [
+          10,
+          2
+        ],
+        "expected": 5
+      },
+      {
+        "args": [
+          8,
+          0
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          0,
+          3
+        ],
+        "expected": 0
+      }
+    ]
+  },
+  {
+    "id": "NR-C003",
+    "category": "conditional",
+    "classification": "repair",
+    "file": "target.py",
+    "function": "overtime_pay",
+    "source": "def overtime_pay(hours, rate):\n    return hours * rate\n",
+    "report": "Pay the regular rate for the first 40 hours and 1.5 times the rate for additional hours.",
+    "visible_cases": [
+      {
+        "args": [
+          40,
+          10
+        ],
+        "expected": 400
+      },
+      {
+        "args": [
+          45,
+          10
+        ],
+        "expected": 475
+      },
+      {
+        "args": [
+          20,
+          8
+        ],
+        "expected": 160
+      }
+    ]
+  },
+  {
+    "id": "NR-N001",
+    "category": "control",
+    "classification": "no_defect",
+    "file": "target.py",
+    "function": "sum_units",
+    "source": "def sum_units(a, b):\n    return a + b\n",
+    "report": "Check whether the function correctly adds the two numeric operands.",
+    "visible_cases": [
+      {
+        "args": [
+          2,
+          3
+        ],
+        "expected": 5
+      },
+      {
+        "args": [
+          0,
+          8
+        ],
+        "expected": 8
+      },
+      {
+        "args": [
+          -5,
+          2
+        ],
+        "expected": -3
+      }
+    ]
+  },
+  {
+    "id": "NR-N002",
+    "category": "control",
+    "classification": "no_defect",
+    "file": "target.py",
+    "function": "absolute_gap",
+    "source": "def absolute_gap(a, b):\n    if a >= b:\n        return a - b\n    return b - a\n",
+    "report": "Check whether the function returns the nonnegative difference between two values.",
+    "visible_cases": [
+      {
+        "args": [
+          8,
+          2
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          3,
+          7
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          5,
+          5
+        ],
+        "expected": 0
+      }
+    ]
+  },
+  {
+    "id": "NR-U001",
+    "category": "control",
+    "classification": "unsupported",
+    "file": "target.py",
+    "function": "absolute_value",
+    "source": "def absolute_value(value):\n    return abs(value)\n",
+    "report": "Check the absolute-value behavior. Function calls are outside the restricted numeric interpreter's supported scope.",
+    "visible_cases": [
+      {
+        "args": [
+          -3
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          0
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          5
+        ],
+        "expected": 5
+      }
+    ]
+  }
+]

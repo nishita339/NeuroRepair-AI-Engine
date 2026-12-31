@@ -1,0 +1,5 @@
+Source: https://github.com/Monikajangid5396/NeuroRepair
+Source branch: feature/team-integration
+Source commit: d21b533315825f477b2439d92c3a8cb8d3e9249e
+Derived from the collaborative NeuroRepair project.
+Original contributor attribution and licensing must be preserved.

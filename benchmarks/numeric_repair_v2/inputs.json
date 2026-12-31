@@ -1,0 +1,1132 @@
+[
+  {
+    "id": "V2-A001",
+    "category": "arithmetic",
+    "kind": "repair",
+    "target_function": "weighted_points",
+    "relative_path": "target.py",
+    "source": "def weighted_points(a, b):\n    return a + b\n",
+    "requirement": "First input has weight two; second has weight three.",
+    "visible_cases": [
+      {
+        "args": [
+          2,
+          3
+        ],
+        "expected": 13
+      },
+      {
+        "args": [
+          0,
+          4
+        ],
+        "expected": 12
+      },
+      {
+        "args": [
+          5,
+          0
+        ],
+        "expected": 10
+      },
+      {
+        "args": [
+          0,
+          0
+        ],
+        "expected": 0
+      }
+    ]
+  },
+  {
+    "id": "V2-A002",
+    "category": "arithmetic",
+    "kind": "repair",
+    "target_function": "trapezoid_area",
+    "relative_path": "target.py",
+    "source": "def trapezoid_area(a, b, h):\n    return (a + b) * h\n",
+    "requirement": "Return the area of a trapezoid with parallel sides a and b and height h.",
+    "visible_cases": [
+      {
+        "args": [
+          4,
+          6,
+          3
+        ],
+        "expected": 15
+      },
+      {
+        "args": [
+          2,
+          8,
+          2
+        ],
+        "expected": 10
+      },
+      {
+        "args": [
+          3,
+          5,
+          4
+        ],
+        "expected": 16
+      },
+      {
+        "args": [
+          5,
+          7,
+          0
+        ],
+        "expected": 0
+      }
+    ]
+  },
+  {
+    "id": "V2-A003",
+    "category": "arithmetic",
+    "kind": "repair",
+    "target_function": "duration_seconds",
+    "relative_path": "target.py",
+    "source": "def duration_seconds(hours, minutes):\n    return hours * 60 + minutes\n",
+    "requirement": "Convert the combined hours and minutes into seconds.",
+    "visible_cases": [
+      {
+        "args": [
+          1,
+          0
+        ],
+        "expected": 3600
+      },
+      {
+        "args": [
+          0,
+          5
+        ],
+        "expected": 300
+      },
+      {
+        "args": [
+          2,
+          30
+        ],
+        "expected": 9000
+      },
+      {
+        "args": [
+          0,
+          0
+        ],
+        "expected": 0
+      }
+    ]
+  },
+  {
+    "id": "V2-A004",
+    "category": "arithmetic",
+    "kind": "repair",
+    "target_function": "unit_margin",
+    "relative_path": "target.py",
+    "source": "def unit_margin(revenue, cost, units):\n    return revenue - cost / units\n",
+    "requirement": "Return profit per unit for nonzero units.",
+    "visible_cases": [
+      {
+        "args": [
+          100,
+          40,
+          10
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          80,
+          20,
+          4
+        ],
+        "expected": 15
+      },
+      {
+        "args": [
+          50,
+          50,
+          2
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          30,
+          50,
+          5
+        ],
+        "expected": -4
+      }
+    ]
+  },
+  {
+    "id": "V2-A005",
+    "category": "arithmetic",
+    "kind": "repair",
+    "target_function": "two_round_growth",
+    "relative_path": "target.py",
+    "source": "def two_round_growth(principal, rate):\n    return principal * (1 + rate / 100)\n",
+    "requirement": "Apply the percentage growth rate twice in succession.",
+    "visible_cases": [
+      {
+        "args": [
+          100,
+          10
+        ],
+        "expected": 121
+      },
+      {
+        "args": [
+          200,
+          20
+        ],
+        "expected": 288
+      },
+      {
+        "args": [
+          80,
+          0
+        ],
+        "expected": 80
+      },
+      {
+        "args": [
+          100,
+          -10
+        ],
+        "expected": 81
+      }
+    ]
+  },
+  {
+    "id": "V2-A006",
+    "category": "arithmetic",
+    "kind": "repair",
+    "target_function": "remaining_energy",
+    "relative_path": "target.py",
+    "source": "def remaining_energy(initial, draw, steps):\n    return initial - draw + steps\n",
+    "requirement": "Subtract the total draw across all steps from initial energy.",
+    "visible_cases": [
+      {
+        "args": [
+          100,
+          5,
+          4
+        ],
+        "expected": 80
+      },
+      {
+        "args": [
+          50,
+          10,
+          3
+        ],
+        "expected": 20
+      },
+      {
+        "args": [
+          30,
+          5,
+          0
+        ],
+        "expected": 30
+      },
+      {
+        "args": [
+          10,
+          5,
+          2
+        ],
+        "expected": 0
+      }
+    ]
+  },
+  {
+    "id": "V2-B001",
+    "category": "boundary",
+    "kind": "repair",
+    "target_function": "usable_width",
+    "relative_path": "target.py",
+    "source": "def usable_width(width, padding):\n    return width - padding * 2\n",
+    "requirement": "Subtract padding on both sides; negative usable width becomes zero.",
+    "visible_cases": [
+      {
+        "args": [
+          10,
+          2
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          4,
+          3
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          8,
+          4
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          15,
+          1
+        ],
+        "expected": 13
+      }
+    ]
+  },
+  {
+    "id": "V2-B002",
+    "category": "boundary",
+    "kind": "repair",
+    "target_function": "limited_speed",
+    "relative_path": "target.py",
+    "source": "def limited_speed(request, limit):\n    return request\n",
+    "requirement": "Restrict signed request to negative limit through positive limit. Limit is nonnegative.",
+    "visible_cases": [
+      {
+        "args": [
+          12,
+          10
+        ],
+        "expected": 10
+      },
+      {
+        "args": [
+          -15,
+          10
+        ],
+        "expected": -10
+      },
+      {
+        "args": [
+          3,
+          10
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          5,
+          0
+        ],
+        "expected": 0
+      }
+    ]
+  },
+  {
+    "id": "V2-B003",
+    "category": "boundary",
+    "kind": "repair",
+    "target_function": "bounded_level",
+    "relative_path": "target.py",
+    "source": "def bounded_level(level, delta):\n    return level + delta\n",
+    "requirement": "Add delta to level and constrain the result to zero through ten.",
+    "visible_cases": [
+      {
+        "args": [
+          8,
+          5
+        ],
+        "expected": 10
+      },
+      {
+        "args": [
+          2,
+          -5
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          3,
+          4
+        ],
+        "expected": 7
+      },
+      {
+        "args": [
+          6,
+          0
+        ],
+        "expected": 6
+      }
+    ]
+  },
+  {
+    "id": "V2-B004",
+    "category": "boundary",
+    "kind": "repair",
+    "target_function": "billable_mass",
+    "relative_path": "target.py",
+    "source": "def billable_mass(mass):\n    return mass\n",
+    "requirement": "The minimum billable mass is one; larger masses remain unchanged.",
+    "visible_cases": [
+      {
+        "args": [
+          0.2
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          0
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          2
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          1
+        ],
+        "expected": 1
+      }
+    ]
+  },
+  {
+    "id": "V2-B005",
+    "category": "boundary",
+    "kind": "repair",
+    "target_function": "capped_reward",
+    "relative_path": "target.py",
+    "source": "def capped_reward(points, multiplier):\n    return points * multiplier\n",
+    "requirement": "Multiply nonnegative points by multiplier; cap rewards at 100.",
+    "visible_cases": [
+      {
+        "args": [
+          40,
+          3
+        ],
+        "expected": 100
+      },
+      {
+        "args": [
+          10,
+          4
+        ],
+        "expected": 40
+      },
+      {
+        "args": [
+          50,
+          2
+        ],
+        "expected": 100
+      },
+      {
+        "args": [
+          0,
+          6
+        ],
+        "expected": 0
+      }
+    ]
+  },
+  {
+    "id": "V2-B006",
+    "category": "boundary",
+    "kind": "repair",
+    "target_function": "temperature_band",
+    "relative_path": "target.py",
+    "source": "def temperature_band(value):\n    return value\n",
+    "requirement": "Clamp the temperature reading to minus ten through forty.",
+    "visible_cases": [
+      {
+        "args": [
+          -20
+        ],
+        "expected": -10
+      },
+      {
+        "args": [
+          55
+        ],
+        "expected": 40
+      },
+      {
+        "args": [
+          20
+        ],
+        "expected": 20
+      },
+      {
+        "args": [
+          -10
+        ],
+        "expected": -10
+      }
+    ]
+  },
+  {
+    "id": "V2-C001",
+    "category": "conditional",
+    "kind": "repair",
+    "target_function": "parking_charge",
+    "relative_path": "target.py",
+    "source": "def parking_charge(hours):\n    return hours * 3\n",
+    "requirement": "For nonnegative hours, first two hours are free; every additional hour costs three.",
+    "visible_cases": [
+      {
+        "args": [
+          1
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          2
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          4
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          0
+        ],
+        "expected": 0
+      }
+    ]
+  },
+  {
+    "id": "V2-C002",
+    "category": "conditional",
+    "kind": "repair",
+    "target_function": "even_bonus",
+    "relative_path": "target.py",
+    "source": "def even_bonus(points):\n    return points + 4\n",
+    "requirement": "Add four bonus points only when the integer points are even.",
+    "visible_cases": [
+      {
+        "args": [
+          2
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          3
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          8
+        ],
+        "expected": 12
+      },
+      {
+        "args": [
+          7
+        ],
+        "expected": 7
+      }
+    ]
+  },
+  {
+    "id": "V2-C003",
+    "category": "conditional",
+    "kind": "repair",
+    "target_function": "excess_charge",
+    "relative_path": "target.py",
+    "source": "def excess_charge(amount):\n    return amount * 0.1\n",
+    "requirement": "For nonnegative amounts, charge ten percent only on the portion above 1000.",
+    "visible_cases": [
+      {
+        "args": [
+          500
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          1000
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          1500
+        ],
+        "expected": 50
+      },
+      {
+        "args": [
+          2000
+        ],
+        "expected": 100
+      }
+    ]
+  },
+  {
+    "id": "V2-C004",
+    "category": "conditional",
+    "kind": "repair",
+    "target_function": "battery_alarm",
+    "relative_path": "target.py",
+    "source": "def battery_alarm(voltage):\n    return 1 if voltage > 3.2 else 0\n",
+    "requirement": "Return one below 3.2 volts; otherwise return zero.",
+    "visible_cases": [
+      {
+        "args": [
+          3.0
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          4.0
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          3.2
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          2.8
+        ],
+        "expected": 1
+      }
+    ]
+  },
+  {
+    "id": "V2-C005",
+    "category": "conditional",
+    "kind": "repair",
+    "target_function": "signed_adjustment",
+    "relative_path": "target.py",
+    "source": "def signed_adjustment(value, direction):\n    return value\n",
+    "requirement": "Negate the value for negative direction; otherwise preserve it.",
+    "visible_cases": [
+      {
+        "args": [
+          5,
+          -1
+        ],
+        "expected": -5
+      },
+      {
+        "args": [
+          8,
+          1
+        ],
+        "expected": 8
+      },
+      {
+        "args": [
+          -3,
+          -1
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          7,
+          0
+        ],
+        "expected": 7
+      }
+    ]
+  },
+  {
+    "id": "V2-C006",
+    "category": "conditional",
+    "kind": "repair",
+    "target_function": "batch_remainder",
+    "relative_path": "target.py",
+    "source": "def batch_remainder(size, capacity):\n    return size % capacity\n",
+    "requirement": "Return zero for nonpositive capacity; otherwise return the remainder.",
+    "visible_cases": [
+      {
+        "args": [
+          17,
+          5
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          12,
+          0
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          11,
+          -2
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          20,
+          4
+        ],
+        "expected": 0
+      }
+    ]
+  },
+  {
+    "id": "V2-M001",
+    "category": "multi_branch",
+    "kind": "repair",
+    "target_function": "delivery_zone_fee",
+    "relative_path": "target.py",
+    "source": "def delivery_zone_fee(distance):\n    return 9\n",
+    "requirement": "Fee is zero for nonpositive distance, four through five, nine above five through twenty, and fifteen above twenty.",
+    "visible_cases": [
+      {
+        "args": [
+          0
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          4
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          15
+        ],
+        "expected": 9
+      },
+      {
+        "args": [
+          25
+        ],
+        "expected": 15
+      }
+    ]
+  },
+  {
+    "id": "V2-M002",
+    "category": "multi_branch",
+    "kind": "repair",
+    "target_function": "signal_grade",
+    "relative_path": "target.py",
+    "source": "def signal_grade(value):\n    return 1 if value > 0 else 0\n",
+    "requirement": "Return minus one for negative values, zero from zero below ten, one from ten through 100, otherwise two.",
+    "visible_cases": [
+      {
+        "args": [
+          -4
+        ],
+        "expected": -1
+      },
+      {
+        "args": [
+          5
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          30
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          120
+        ],
+        "expected": 2
+      }
+    ]
+  },
+  {
+    "id": "V2-M003",
+    "category": "multi_branch",
+    "kind": "repair",
+    "target_function": "tiered_commission",
+    "relative_path": "target.py",
+    "source": "def tiered_commission(sales):\n    return sales * 0.1\n",
+    "requirement": "For nonnegative sales, commission is five percent of first 100, ten percent of next 400, and twenty percent thereafter.",
+    "visible_cases": [
+      {
+        "args": [
+          80
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          200
+        ],
+        "expected": 15
+      },
+      {
+        "args": [
+          500
+        ],
+        "expected": 45
+      },
+      {
+        "args": [
+          600
+        ],
+        "expected": 65
+      }
+    ]
+  },
+  {
+    "id": "V2-M004",
+    "category": "multi_branch",
+    "kind": "repair",
+    "target_function": "tiered_water_charge",
+    "relative_path": "target.py",
+    "source": "def tiered_water_charge(volume):\n    return volume * 2\n",
+    "requirement": "Nonpositive volume costs zero. First ten units cost two each, next ten cost three each, remaining units cost five each.",
+    "visible_cases": [
+      {
+        "args": [
+          -2
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          5
+        ],
+        "expected": 10
+      },
+      {
+        "args": [
+          15
+        ],
+        "expected": 35
+      },
+      {
+        "args": [
+          25
+        ],
+        "expected": 75
+      }
+    ]
+  },
+  {
+    "id": "V2-M005",
+    "category": "multi_branch",
+    "kind": "repair",
+    "target_function": "nonnegative_average",
+    "relative_path": "target.py",
+    "source": "def nonnegative_average(total, count):\n    return total / count\n",
+    "requirement": "Return zero when count is nonpositive or total is negative; otherwise return the average.",
+    "visible_cases": [
+      {
+        "args": [
+          20,
+          4
+        ],
+        "expected": 5
+      },
+      {
+        "args": [
+          10,
+          0
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          -12,
+          3
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          10,
+          -2
+        ],
+        "expected": 0
+      }
+    ]
+  },
+  {
+    "id": "V2-M006",
+    "category": "multi_branch",
+    "kind": "repair",
+    "target_function": "change_fee",
+    "relative_path": "target.py",
+    "source": "def change_fee(days, amount):\n    return amount * 0.2\n",
+    "requirement": "For nonnegative amounts, fee is zero for negative days, fifty percent through two days, twenty percent through seven days, and zero thereafter.",
+    "visible_cases": [
+      {
+        "args": [
+          -1,
+          100
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          1,
+          100
+        ],
+        "expected": 50
+      },
+      {
+        "args": [
+          5,
+          200
+        ],
+        "expected": 40
+      },
+      {
+        "args": [
+          10,
+          100
+        ],
+        "expected": 0
+      }
+    ]
+  },
+  {
+    "id": "V2-N001",
+    "category": "no_defect",
+    "kind": "no_defect",
+    "target_function": "linear_index",
+    "relative_path": "target.py",
+    "source": "def linear_index(row, width, column):\n    return row * width + column\n",
+    "requirement": "Investigate a suspected defect. Expected behavior is zero-based row-major linear indexing.",
+    "visible_cases": [
+      {
+        "args": [
+          2,
+          5,
+          1
+        ],
+        "expected": 11
+      },
+      {
+        "args": [
+          0,
+          8,
+          3
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          4,
+          6,
+          0
+        ],
+        "expected": 24
+      },
+      {
+        "args": [
+          0,
+          1,
+          0
+        ],
+        "expected": 0
+      }
+    ]
+  },
+  {
+    "id": "V2-N002",
+    "category": "no_defect",
+    "kind": "no_defect",
+    "target_function": "positive_part",
+    "relative_path": "target.py",
+    "source": "def positive_part(value):\n    return 0 if value < 0 else value\n",
+    "requirement": "Investigate suspected incorrect handling of negative values. Expected behavior is zero for negatives, unchanged otherwise.",
+    "visible_cases": [
+      {
+        "args": [
+          -5
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          3
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          0
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          1.5
+        ],
+        "expected": 1.5
+      }
+    ]
+  },
+  {
+    "id": "V2-N003",
+    "category": "no_defect",
+    "kind": "no_defect",
+    "target_function": "cycle_position",
+    "relative_path": "target.py",
+    "source": "def cycle_position(index, size):\n    return index % size\n",
+    "requirement": "Investigate suspected cycle indexing defect. Expected behavior is Python remainder with positive size.",
+    "visible_cases": [
+      {
+        "args": [
+          12,
+          5
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          10,
+          5
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          1,
+          4
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          -1,
+          5
+        ],
+        "expected": 4
+      }
+    ]
+  },
+  {
+    "id": "V2-U001",
+    "category": "unsupported_scope",
+    "kind": "unsupported",
+    "target_function": "square_value",
+    "relative_path": "target.py",
+    "source": "def square_value(value):\n    return value ** 2\n",
+    "requirement": "Analyze whether the function returns the square.",
+    "visible_cases": [
+      {
+        "args": [
+          2
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          -3
+        ],
+        "expected": 9
+      },
+      {
+        "args": [
+          0
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          5
+        ],
+        "expected": 25
+      }
+    ]
+  },
+  {
+    "id": "V2-U002",
+    "category": "unsupported_scope",
+    "kind": "unsupported",
+    "target_function": "double_value",
+    "relative_path": "target.py",
+    "source": "def double_value(value):\n    result = value * 2\n    return result\n",
+    "requirement": "Analyze whether the function doubles its argument.",
+    "visible_cases": [
+      {
+        "args": [
+          3
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          -2
+        ],
+        "expected": -4
+      },
+      {
+        "args": [
+          0
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          1.5
+        ],
+        "expected": 3
+      }
+    ]
+  },
+  {
+    "id": "V2-U003",
+    "category": "unsupported_scope",
+    "kind": "unsupported",
+    "target_function": "rounded_value",
+    "relative_path": "target.py",
+    "source": "def rounded_value(value):\n    return round(value)\n",
+    "requirement": "Analyze whether the function rounds to the nearest integer using Python rounding semantics.",
+    "visible_cases": [
+      {
+        "args": [
+          1.2
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          2.8
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          -1.2
+        ],
+        "expected": -1
+      },
+      {
+        "args": [
+          0
+        ],
+        "expected": 0
+      }
+    ]
+  }
+]

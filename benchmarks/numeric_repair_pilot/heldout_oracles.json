@@ -1,0 +1,317 @@
+[
+  {
+    "id": "NR-B001",
+    "held_out_cases": [
+      {
+        "args": [
+          25,
+          26
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          16,
+          -3
+        ],
+        "expected": 16
+      },
+      {
+        "args": [
+          17,
+          9
+        ],
+        "expected": 8
+      }
+    ],
+    "reference_source": "def capacity_left(capacity, used):\n    if capacity - used < 0:\n        return 0\n    if capacity - used > capacity:\n        return capacity\n    return capacity - used\n"
+  },
+  {
+    "id": "NR-B002",
+    "held_out_cases": [
+      {
+        "args": [
+          6,
+          4
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          7,
+          -1
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          9,
+          3
+        ],
+        "expected": 6
+      }
+    ],
+    "reference_source": "def scaled_signal(ceiling, signal):\n    if signal * 2 < 0:\n        return 0\n    if signal * 2 > ceiling:\n        return ceiling\n    return signal * 2\n"
+  },
+  {
+    "id": "NR-B003",
+    "held_out_cases": [
+      {
+        "args": [
+          3,
+          7
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          10,
+          -1
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          8,
+          8
+        ],
+        "expected": 8
+      }
+    ],
+    "reference_source": "def shipment_quantity(stock, requested):\n    if requested < 0:\n        return 0\n    if requested > stock:\n        return stock\n    return requested\n"
+  },
+  {
+    "id": "NR-A001",
+    "held_out_cases": [
+      {
+        "args": [
+          9,
+          2
+        ],
+        "expected": 4.5
+      },
+      {
+        "args": [
+          21,
+          7
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          4,
+          1
+        ],
+        "expected": 4
+      }
+    ],
+    "reference_source": "def mean_cost(total, count):\n    return total / count\n"
+  },
+  {
+    "id": "NR-A002",
+    "held_out_cases": [
+      {
+        "args": [
+          10
+        ],
+        "expected": 50
+      },
+      {
+        "args": [
+          25
+        ],
+        "expected": 77
+      },
+      {
+        "args": [
+          -10
+        ],
+        "expected": 14
+      }
+    ],
+    "reference_source": "def celsius_to_fahrenheit(value):\n    return value * 9 / 5 + 32\n"
+  },
+  {
+    "id": "NR-A003",
+    "held_out_cases": [
+      {
+        "args": [
+          2.5,
+          3
+        ],
+        "expected": 11
+      },
+      {
+        "args": [
+          0,
+          0
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          10,
+          7
+        ],
+        "expected": 34
+      }
+    ],
+    "reference_source": "def rectangle_perimeter(width, height):\n    return 2 * (width + height)\n"
+  },
+  {
+    "id": "NR-C001",
+    "held_out_cases": [
+      {
+        "args": [
+          19
+        ],
+        "expected": 24
+      },
+      {
+        "args": [
+          0
+        ],
+        "expected": 5
+      },
+      {
+        "args": [
+          20.5
+        ],
+        "expected": 20.5
+      }
+    ],
+    "reference_source": "def order_total(amount):\n    if amount < 20:\n        return amount + 5\n    return amount\n"
+  },
+  {
+    "id": "NR-C002",
+    "held_out_cases": [
+      {
+        "args": [
+          5,
+          0
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          -9,
+          3
+        ],
+        "expected": -3
+      },
+      {
+        "args": [
+          7,
+          2
+        ],
+        "expected": 3.5
+      }
+    ],
+    "reference_source": "def safe_ratio(numerator, denominator):\n    if denominator == 0:\n        return 0\n    return numerator / denominator\n"
+  },
+  {
+    "id": "NR-C003",
+    "held_out_cases": [
+      {
+        "args": [
+          41,
+          20
+        ],
+        "expected": 830
+      },
+      {
+        "args": [
+          50,
+          12
+        ],
+        "expected": 660
+      },
+      {
+        "args": [
+          35,
+          10
+        ],
+        "expected": 350
+      }
+    ],
+    "reference_source": "def overtime_pay(hours, rate):\n    if hours > 40:\n        return 40 * rate + (hours - 40) * rate * 1.5\n    return hours * rate\n"
+  },
+  {
+    "id": "NR-N001",
+    "held_out_cases": [
+      {
+        "args": [
+          12,
+          7
+        ],
+        "expected": 19
+      },
+      {
+        "args": [
+          0,
+          0
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          1.5,
+          2.5
+        ],
+        "expected": 4
+      }
+    ],
+    "reference_source": "def sum_units(a, b):\n    return a + b\n"
+  },
+  {
+    "id": "NR-N002",
+    "held_out_cases": [
+      {
+        "args": [
+          -4,
+          3
+        ],
+        "expected": 7
+      },
+      {
+        "args": [
+          0,
+          9
+        ],
+        "expected": 9
+      },
+      {
+        "args": [
+          2.5,
+          1
+        ],
+        "expected": 1.5
+      }
+    ],
+    "reference_source": "def absolute_gap(a, b):\n    if a >= b:\n        return a - b\n    return b - a\n"
+  },
+  {
+    "id": "NR-U001",
+    "held_out_cases": [
+      {
+        "args": [
+          -8
+        ],
+        "expected": 8
+      },
+      {
+        "args": [
+          11
+        ],
+        "expected": 11
+      },
+      {
+        "args": [
+          -1.5
+        ],
+        "expected": 1.5
+      }
+    ],
+    "reference_source": null
+  }
+]

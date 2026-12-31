@@ -1,0 +1,982 @@
+[
+  {
+    "id": "V2-A001",
+    "reference_source": "def weighted_points(a, b):\n    return 2 * a + 3 * b\n",
+    "heldout_cases": [
+      {
+        "args": [
+          7,
+          2
+        ],
+        "expected": 20
+      },
+      {
+        "args": [
+          1,
+          8
+        ],
+        "expected": 26
+      },
+      {
+        "args": [
+          -2,
+          4
+        ],
+        "expected": 8
+      },
+      {
+        "args": [
+          3,
+          1
+        ],
+        "expected": 9
+      }
+    ]
+  },
+  {
+    "id": "V2-A002",
+    "reference_source": "def trapezoid_area(a, b, h):\n    return (a + b) * h / 2\n",
+    "heldout_cases": [
+      {
+        "args": [
+          2,
+          7,
+          3
+        ],
+        "expected": 13.5
+      },
+      {
+        "args": [
+          8,
+          12,
+          4
+        ],
+        "expected": 40
+      },
+      {
+        "args": [
+          1,
+          3,
+          5
+        ],
+        "expected": 10
+      },
+      {
+        "args": [
+          9,
+          11,
+          2
+        ],
+        "expected": 20
+      }
+    ]
+  },
+  {
+    "id": "V2-A003",
+    "reference_source": "def duration_seconds(hours, minutes):\n    return hours * 3600 + minutes * 60\n",
+    "heldout_cases": [
+      {
+        "args": [
+          3,
+          15
+        ],
+        "expected": 11700
+      },
+      {
+        "args": [
+          0,
+          45
+        ],
+        "expected": 2700
+      },
+      {
+        "args": [
+          5,
+          10
+        ],
+        "expected": 18600
+      },
+      {
+        "args": [
+          1,
+          25
+        ],
+        "expected": 5100
+      }
+    ]
+  },
+  {
+    "id": "V2-A004",
+    "reference_source": "def unit_margin(revenue, cost, units):\n    return (revenue - cost) / units\n",
+    "heldout_cases": [
+      {
+        "args": [
+          120,
+          60,
+          3
+        ],
+        "expected": 20
+      },
+      {
+        "args": [
+          200,
+          80,
+          8
+        ],
+        "expected": 15
+      },
+      {
+        "args": [
+          9,
+          4,
+          2
+        ],
+        "expected": 2.5
+      },
+      {
+        "args": [
+          60,
+          90,
+          6
+        ],
+        "expected": -5
+      }
+    ]
+  },
+  {
+    "id": "V2-A005",
+    "reference_source": "def two_round_growth(principal, rate):\n    return principal * (1 + rate / 100) * (1 + rate / 100)\n",
+    "heldout_cases": [
+      {
+        "args": [
+          400,
+          5
+        ],
+        "expected": 441
+      },
+      {
+        "args": [
+          50,
+          100
+        ],
+        "expected": 200
+      },
+      {
+        "args": [
+          250,
+          20
+        ],
+        "expected": 360
+      },
+      {
+        "args": [
+          100,
+          -20
+        ],
+        "expected": 64
+      }
+    ]
+  },
+  {
+    "id": "V2-A006",
+    "reference_source": "def remaining_energy(initial, draw, steps):\n    return initial - draw * steps\n",
+    "heldout_cases": [
+      {
+        "args": [
+          200,
+          15,
+          4
+        ],
+        "expected": 140
+      },
+      {
+        "args": [
+          70,
+          8,
+          5
+        ],
+        "expected": 30
+      },
+      {
+        "args": [
+          40,
+          3,
+          6
+        ],
+        "expected": 22
+      },
+      {
+        "args": [
+          25,
+          2.5,
+          4
+        ],
+        "expected": 15
+      }
+    ]
+  },
+  {
+    "id": "V2-B001",
+    "reference_source": "def usable_width(width, padding):\n    return 0 if width - padding * 2 < 0 else width - padding * 2\n",
+    "heldout_cases": [
+      {
+        "args": [
+          3,
+          5
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          20,
+          4
+        ],
+        "expected": 12
+      },
+      {
+        "args": [
+          1,
+          1
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          7,
+          2.5
+        ],
+        "expected": 2
+      }
+    ]
+  },
+  {
+    "id": "V2-B002",
+    "reference_source": "def limited_speed(request, limit):\n    if request > limit:\n        return limit\n    if request < -limit:\n        return -limit\n    return request\n",
+    "heldout_cases": [
+      {
+        "args": [
+          -40,
+          20
+        ],
+        "expected": -20
+      },
+      {
+        "args": [
+          30,
+          15
+        ],
+        "expected": 15
+      },
+      {
+        "args": [
+          -4,
+          8
+        ],
+        "expected": -4
+      },
+      {
+        "args": [
+          0,
+          3
+        ],
+        "expected": 0
+      }
+    ]
+  },
+  {
+    "id": "V2-B003",
+    "reference_source": "def bounded_level(level, delta):\n    if level + delta < 0:\n        return 0\n    if level + delta > 10:\n        return 10\n    return level + delta\n",
+    "heldout_cases": [
+      {
+        "args": [
+          1,
+          -9
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          9,
+          8
+        ],
+        "expected": 10
+      },
+      {
+        "args": [
+          5,
+          -2
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          2.5,
+          1.5
+        ],
+        "expected": 4
+      }
+    ]
+  },
+  {
+    "id": "V2-B004",
+    "reference_source": "def billable_mass(mass):\n    return 1 if mass < 1 else mass\n",
+    "heldout_cases": [
+      {
+        "args": [
+          0.5
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          0.99
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          3.5
+        ],
+        "expected": 3.5
+      },
+      {
+        "args": [
+          12
+        ],
+        "expected": 12
+      }
+    ]
+  },
+  {
+    "id": "V2-B005",
+    "reference_source": "def capped_reward(points, multiplier):\n    return 100 if points * multiplier > 100 else points * multiplier\n",
+    "heldout_cases": [
+      {
+        "args": [
+          60,
+          4
+        ],
+        "expected": 100
+      },
+      {
+        "args": [
+          25,
+          2
+        ],
+        "expected": 50
+      },
+      {
+        "args": [
+          110,
+          1
+        ],
+        "expected": 100
+      },
+      {
+        "args": [
+          12,
+          2.5
+        ],
+        "expected": 30
+      }
+    ]
+  },
+  {
+    "id": "V2-B006",
+    "reference_source": "def temperature_band(value):\n    if value < -10:\n        return -10\n    if value > 40:\n        return 40\n    return value\n",
+    "heldout_cases": [
+      {
+        "args": [
+          -15
+        ],
+        "expected": -10
+      },
+      {
+        "args": [
+          80
+        ],
+        "expected": 40
+      },
+      {
+        "args": [
+          3.5
+        ],
+        "expected": 3.5
+      },
+      {
+        "args": [
+          40
+        ],
+        "expected": 40
+      }
+    ]
+  },
+  {
+    "id": "V2-C001",
+    "reference_source": "def parking_charge(hours):\n    return 0 if hours <= 2 else (hours - 2) * 3\n",
+    "heldout_cases": [
+      {
+        "args": [
+          3
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          7
+        ],
+        "expected": 15
+      },
+      {
+        "args": [
+          2.5
+        ],
+        "expected": 1.5
+      },
+      {
+        "args": [
+          1.5
+        ],
+        "expected": 0
+      }
+    ]
+  },
+  {
+    "id": "V2-C002",
+    "reference_source": "def even_bonus(points):\n    return points + 4 if points % 2 == 0 else points\n",
+    "heldout_cases": [
+      {
+        "args": [
+          12
+        ],
+        "expected": 16
+      },
+      {
+        "args": [
+          15
+        ],
+        "expected": 15
+      },
+      {
+        "args": [
+          0
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          9
+        ],
+        "expected": 9
+      }
+    ]
+  },
+  {
+    "id": "V2-C003",
+    "reference_source": "def excess_charge(amount):\n    return 0 if amount <= 1000 else (amount - 1000) * 0.1\n",
+    "heldout_cases": [
+      {
+        "args": [
+          750
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          1200
+        ],
+        "expected": 20
+      },
+      {
+        "args": [
+          3000
+        ],
+        "expected": 200
+      },
+      {
+        "args": [
+          1100
+        ],
+        "expected": 10
+      }
+    ]
+  },
+  {
+    "id": "V2-C004",
+    "reference_source": "def battery_alarm(voltage):\n    return 1 if voltage < 3.2 else 0\n",
+    "heldout_cases": [
+      {
+        "args": [
+          3.1
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          3.8
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          3.21
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          3.19
+        ],
+        "expected": 1
+      }
+    ]
+  },
+  {
+    "id": "V2-C005",
+    "reference_source": "def signed_adjustment(value, direction):\n    return -value if direction < 0 else value\n",
+    "heldout_cases": [
+      {
+        "args": [
+          12,
+          -2
+        ],
+        "expected": -12
+      },
+      {
+        "args": [
+          4,
+          3
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          0,
+          -1
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          -9,
+          -5
+        ],
+        "expected": 9
+      }
+    ]
+  },
+  {
+    "id": "V2-C006",
+    "reference_source": "def batch_remainder(size, capacity):\n    return 0 if capacity <= 0 else size % capacity\n",
+    "heldout_cases": [
+      {
+        "args": [
+          9,
+          0
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          23,
+          6
+        ],
+        "expected": 5
+      },
+      {
+        "args": [
+          15,
+          -4
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          14,
+          3
+        ],
+        "expected": 2
+      }
+    ]
+  },
+  {
+    "id": "V2-M001",
+    "reference_source": "def delivery_zone_fee(distance):\n    if distance <= 0:\n        return 0\n    if distance <= 5:\n        return 4\n    if distance <= 20:\n        return 9\n    return 15\n",
+    "heldout_cases": [
+      {
+        "args": [
+          -1
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          5
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          20
+        ],
+        "expected": 9
+      },
+      {
+        "args": [
+          21
+        ],
+        "expected": 15
+      }
+    ]
+  },
+  {
+    "id": "V2-M002",
+    "reference_source": "def signal_grade(value):\n    if value < 0:\n        return -1\n    if value < 10:\n        return 0\n    if value <= 100:\n        return 1\n    return 2\n",
+    "heldout_cases": [
+      {
+        "args": [
+          -0.5
+        ],
+        "expected": -1
+      },
+      {
+        "args": [
+          0
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          100
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          101
+        ],
+        "expected": 2
+      }
+    ]
+  },
+  {
+    "id": "V2-M003",
+    "reference_source": "def tiered_commission(sales):\n    if sales <= 100:\n        return sales * 0.05\n    if sales <= 500:\n        return 5 + (sales - 100) * 0.1\n    return 45 + (sales - 500) * 0.2\n",
+    "heldout_cases": [
+      {
+        "args": [
+          100
+        ],
+        "expected": 5
+      },
+      {
+        "args": [
+          150
+        ],
+        "expected": 10
+      },
+      {
+        "args": [
+          400
+        ],
+        "expected": 35
+      },
+      {
+        "args": [
+          1000
+        ],
+        "expected": 145
+      }
+    ]
+  },
+  {
+    "id": "V2-M004",
+    "reference_source": "def tiered_water_charge(volume):\n    if volume <= 0:\n        return 0\n    if volume <= 10:\n        return volume * 2\n    if volume <= 20:\n        return 20 + (volume - 10) * 3\n    return 50 + (volume - 20) * 5\n",
+    "heldout_cases": [
+      {
+        "args": [
+          0
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          10
+        ],
+        "expected": 20
+      },
+      {
+        "args": [
+          20
+        ],
+        "expected": 50
+      },
+      {
+        "args": [
+          30
+        ],
+        "expected": 100
+      }
+    ]
+  },
+  {
+    "id": "V2-M005",
+    "reference_source": "def nonnegative_average(total, count):\n    if count <= 0:\n        return 0\n    if total < 0:\n        return 0\n    return total / count\n",
+    "heldout_cases": [
+      {
+        "args": [
+          21,
+          2
+        ],
+        "expected": 10.5
+      },
+      {
+        "args": [
+          8,
+          0
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          -15,
+          5
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          12,
+          -4
+        ],
+        "expected": 0
+      }
+    ]
+  },
+  {
+    "id": "V2-M006",
+    "reference_source": "def change_fee(days, amount):\n    if days < 0:\n        return 0\n    if days <= 2:\n        return amount * 0.5\n    if days <= 7:\n        return amount * 0.2\n    return 0\n",
+    "heldout_cases": [
+      {
+        "args": [
+          0,
+          80
+        ],
+        "expected": 40
+      },
+      {
+        "args": [
+          2,
+          120
+        ],
+        "expected": 60
+      },
+      {
+        "args": [
+          7,
+          50
+        ],
+        "expected": 10
+      },
+      {
+        "args": [
+          8,
+          100
+        ],
+        "expected": 0
+      }
+    ]
+  },
+  {
+    "id": "V2-N001",
+    "reference_source": "def linear_index(row, width, column):\n    return row * width + column\n",
+    "heldout_cases": [
+      {
+        "args": [
+          3,
+          7,
+          2
+        ],
+        "expected": 23
+      },
+      {
+        "args": [
+          8,
+          3,
+          1
+        ],
+        "expected": 25
+      },
+      {
+        "args": [
+          1,
+          10,
+          9
+        ],
+        "expected": 19
+      },
+      {
+        "args": [
+          5,
+          5,
+          4
+        ],
+        "expected": 29
+      }
+    ]
+  },
+  {
+    "id": "V2-N002",
+    "reference_source": "def positive_part(value):\n    return 0 if value < 0 else value\n",
+    "heldout_cases": [
+      {
+        "args": [
+          -7.5
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          8
+        ],
+        "expected": 8
+      },
+      {
+        "args": [
+          -1
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          0.25
+        ],
+        "expected": 0.25
+      }
+    ]
+  },
+  {
+    "id": "V2-N003",
+    "reference_source": "def cycle_position(index, size):\n    return index % size\n",
+    "heldout_cases": [
+      {
+        "args": [
+          24,
+          7
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          15,
+          3
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          -2,
+          7
+        ],
+        "expected": 5
+      },
+      {
+        "args": [
+          9,
+          2
+        ],
+        "expected": 1
+      }
+    ]
+  },
+  {
+    "id": "V2-U001",
+    "reference_source": "def square_value(value):\n    return value ** 2\n",
+    "heldout_cases": [
+      {
+        "args": [
+          7
+        ],
+        "expected": 49
+      },
+      {
+        "args": [
+          -4
+        ],
+        "expected": 16
+      },
+      {
+        "args": [
+          1.5
+        ],
+        "expected": 2.25
+      },
+      {
+        "args": [
+          10
+        ],
+        "expected": 100
+      }
+    ]
+  },
+  {
+    "id": "V2-U002",
+    "reference_source": "def double_value(value):\n    result = value * 2\n    return result\n",
+    "heldout_cases": [
+      {
+        "args": [
+          8
+        ],
+        "expected": 16
+      },
+      {
+        "args": [
+          -7
+        ],
+        "expected": -14
+      },
+      {
+        "args": [
+          2.5
+        ],
+        "expected": 5
+      },
+      {
+        "args": [
+          10
+        ],
+        "expected": 20
+      }
+    ]
+  },
+  {
+    "id": "V2-U003",
+    "reference_source": "def rounded_value(value):\n    return round(value)\n",
+    "heldout_cases": [
+      {
+        "args": [
+          3.2
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          4.8
+        ],
+        "expected": 5
+      },
+      {
+        "args": [
+          -2.8
+        ],
+        "expected": -3
+      },
+      {
+        "args": [
+          1.5
+        ],
+        "expected": 2
+      }
+    ]
+  }
+]
