@@ -1,0 +1,44 @@
+name: neurorepair-personal
+
+services:
+  ai-engine:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    image: neurorepair-ai-engine:dev
+
+    network_mode: host
+
+    environment:
+      NEUROREPAIR_ENABLE_CLOUD: "0"
+      NEUROREPAIR_LAB_TOKEN: ${NEUROREPAIR_LAB_TOKEN:?Set a session token}
+
+    command:
+      - python
+      - -m
+      - uvicorn
+      - api_server:app
+      - --host
+      - "127.0.0.1"
+      - --port
+      - "18001"
+
+    restart: "no"
+
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:18001/health', timeout=2)"
+      interval: 10s
+      timeout: 3s
+      retries: 5
+      start_period: 10s
+
+    cap_drop:
+      - ALL
+
+    security_opt:
+      - no-new-privileges:true

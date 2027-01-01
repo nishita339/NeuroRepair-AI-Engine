@@ -100,3 +100,48 @@ commit fingerprint.
 
 This repository preserves acknowledgement of the team
 project and does not claim sole authorship of shared code.
+
+## Docker Deployment
+
+### Requirements
+
+- Docker Desktop and Docker Compose
+- Host-installed Ollama
+- Qwen 2.5 7B Instruct Q4_K_M
+- Host networking enabled when applicable
+
+### Validated Environment
+
+- Python 3.12
+- NVIDIA RTX 4060 GPU
+- 717 passing regression tests
+- 42 benchmark tasks
+- 312 numeric examples
+- Docker image approximately 347 MB
+
+### Usage
+
+Start host Ollama before deployment.
+
+Set NEUROREPAIR_LAB_TOKEN to a randomly generated session token.
+
+Start: `docker compose up -d --build --wait`
+
+Stop: `docker compose down`
+
+Health: http://localhost:18001/health
+
+Swagger: http://localhost:18001/docs
+
+Use the same shell and token when stopping the service.
+
+### Security and Limitations
+
+- Non-root container execution.
+- Localhost-bound API.
+- Temporary project storage.
+- Cloud inference disabled.
+- No automatic patch application.
+- Restricted numeric behavioral verification.
+- Host networking is intended for trusted local development.
+- Base image and system packages are not immutable-pinned.

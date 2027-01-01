@@ -52,3 +52,32 @@ jobs:
         run: |
           git diff --exit-code
           test -z "$(git status --porcelain)"
+
+  docker-validation:
+    name: Docker Build and Offline Validation
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Build Docker image
+        run: docker build -t neurorepair-ai-engine:ci .
+
+      - name: Container regression tests
+        run: |
+          docker run --rm --network none \
+            neurorepair-ai-engine:ci \
+            python -m unittest discover -s tests -q
+
+      - name: Benchmark V1
+        run: |
+          docker run --rm --network none -w /app \
+            neurorepair-ai-engine:ci \
+            python benchmarks/numeric_repair_pilot/validate_dataset.py
+
+      - name: Benchmark V2
+        run: |
+          docker run --rm --network none -w /app \
+            neurorepair-ai-engine:ci \
+            python benchmarks/numeric_repair_v2/validate_dataset.py
