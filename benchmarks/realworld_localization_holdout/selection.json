@@ -1,0 +1,190 @@
+{
+  "dataset": "BugsInPy",
+  "revision": "11c5f1eea954a42132cfd06bf257766a7963e0fd",
+  "selection_seed": "neurorepair-independent-holdout-01",
+  "development_tasks": 20,
+  "holdout_tasks": 30,
+  "project_disjoint": true,
+  "tasks": [
+    {
+      "task_id": "BIP-ansible-6",
+      "project": "ansible",
+      "bug_id": "6",
+      "metadata_path": "projects/ansible/bugs/6/bug.info"
+    },
+    {
+      "task_id": "BIP-ansible-8",
+      "project": "ansible",
+      "bug_id": "8",
+      "metadata_path": "projects/ansible/bugs/8/bug.info"
+    },
+    {
+      "task_id": "BIP-ansible-10",
+      "project": "ansible",
+      "bug_id": "10",
+      "metadata_path": "projects/ansible/bugs/10/bug.info"
+    },
+    {
+      "task_id": "BIP-ansible-9",
+      "project": "ansible",
+      "bug_id": "9",
+      "metadata_path": "projects/ansible/bugs/9/bug.info"
+    },
+    {
+      "task_id": "BIP-ansible-14",
+      "project": "ansible",
+      "bug_id": "14",
+      "metadata_path": "projects/ansible/bugs/14/bug.info"
+    },
+    {
+      "task_id": "BIP-ansible-1",
+      "project": "ansible",
+      "bug_id": "1",
+      "metadata_path": "projects/ansible/bugs/1/bug.info"
+    },
+    {
+      "task_id": "BIP-luigi-19",
+      "project": "luigi",
+      "bug_id": "19",
+      "metadata_path": "projects/luigi/bugs/19/bug.info"
+    },
+    {
+      "task_id": "BIP-luigi-16",
+      "project": "luigi",
+      "bug_id": "16",
+      "metadata_path": "projects/luigi/bugs/16/bug.info"
+    },
+    {
+      "task_id": "BIP-luigi-28",
+      "project": "luigi",
+      "bug_id": "28",
+      "metadata_path": "projects/luigi/bugs/28/bug.info"
+    },
+    {
+      "task_id": "BIP-luigi-10",
+      "project": "luigi",
+      "bug_id": "10",
+      "metadata_path": "projects/luigi/bugs/10/bug.info"
+    },
+    {
+      "task_id": "BIP-luigi-2",
+      "project": "luigi",
+      "bug_id": "2",
+      "metadata_path": "projects/luigi/bugs/2/bug.info"
+    },
+    {
+      "task_id": "BIP-luigi-23",
+      "project": "luigi",
+      "bug_id": "23",
+      "metadata_path": "projects/luigi/bugs/23/bug.info"
+    },
+    {
+      "task_id": "BIP-scrapy-31",
+      "project": "scrapy",
+      "bug_id": "31",
+      "metadata_path": "projects/scrapy/bugs/31/bug.info"
+    },
+    {
+      "task_id": "BIP-scrapy-16",
+      "project": "scrapy",
+      "bug_id": "16",
+      "metadata_path": "projects/scrapy/bugs/16/bug.info"
+    },
+    {
+      "task_id": "BIP-scrapy-27",
+      "project": "scrapy",
+      "bug_id": "27",
+      "metadata_path": "projects/scrapy/bugs/27/bug.info"
+    },
+    {
+      "task_id": "BIP-scrapy-10",
+      "project": "scrapy",
+      "bug_id": "10",
+      "metadata_path": "projects/scrapy/bugs/10/bug.info"
+    },
+    {
+      "task_id": "BIP-scrapy-15",
+      "project": "scrapy",
+      "bug_id": "15",
+      "metadata_path": "projects/scrapy/bugs/15/bug.info"
+    },
+    {
+      "task_id": "BIP-scrapy-36",
+      "project": "scrapy",
+      "bug_id": "36",
+      "metadata_path": "projects/scrapy/bugs/36/bug.info"
+    },
+    {
+      "task_id": "BIP-tornado-15",
+      "project": "tornado",
+      "bug_id": "15",
+      "metadata_path": "projects/tornado/bugs/15/bug.info"
+    },
+    {
+      "task_id": "BIP-tornado-2",
+      "project": "tornado",
+      "bug_id": "2",
+      "metadata_path": "projects/tornado/bugs/2/bug.info"
+    },
+    {
+      "task_id": "BIP-tornado-8",
+      "project": "tornado",
+      "bug_id": "8",
+      "metadata_path": "projects/tornado/bugs/8/bug.info"
+    },
+    {
+      "task_id": "BIP-tornado-1",
+      "project": "tornado",
+      "bug_id": "1",
+      "metadata_path": "projects/tornado/bugs/1/bug.info"
+    },
+    {
+      "task_id": "BIP-tornado-13",
+      "project": "tornado",
+      "bug_id": "13",
+      "metadata_path": "projects/tornado/bugs/13/bug.info"
+    },
+    {
+      "task_id": "BIP-tornado-16",
+      "project": "tornado",
+      "bug_id": "16",
+      "metadata_path": "projects/tornado/bugs/16/bug.info"
+    },
+    {
+      "task_id": "BIP-youtube-dl-41",
+      "project": "youtube-dl",
+      "bug_id": "41",
+      "metadata_path": "projects/youtube-dl/bugs/41/bug.info"
+    },
+    {
+      "task_id": "BIP-youtube-dl-37",
+      "project": "youtube-dl",
+      "bug_id": "37",
+      "metadata_path": "projects/youtube-dl/bugs/37/bug.info"
+    },
+    {
+      "task_id": "BIP-youtube-dl-43",
+      "project": "youtube-dl",
+      "bug_id": "43",
+      "metadata_path": "projects/youtube-dl/bugs/43/bug.info"
+    },
+    {
+      "task_id": "BIP-youtube-dl-31",
+      "project": "youtube-dl",
+      "bug_id": "31",
+      "metadata_path": "projects/youtube-dl/bugs/31/bug.info"
+    },
+    {
+      "task_id": "BIP-youtube-dl-17",
+      "project": "youtube-dl",
+      "bug_id": "17",
+      "metadata_path": "projects/youtube-dl/bugs/17/bug.info"
+    },
+    {
+      "task_id": "BIP-youtube-dl-34",
+      "project": "youtube-dl",
+      "bug_id": "34",
+      "metadata_path": "projects/youtube-dl/bugs/34/bug.info"
+    }
+  ]
+}

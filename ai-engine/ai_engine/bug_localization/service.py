@@ -11,7 +11,15 @@ from ai_engine.repository.dependency_analyzer import DependencyAnalyzer
 from ai_engine.repository.indexer import RepositoryIndex
 from ai_engine.repository.assistant import RepositoryAssistant
 
-from ai_engine.repository.exceptions import RepositoryLimitError
+from ai_engine.repository.exceptions import (
+    RepositoryLimitError,
+    SourceParseError,
+)
+
+from ai_engine.bug_localization.admission import (
+    AdmissionCoverage,
+    select_source_files,
+)
 from ai_engine.repository.search import normalize_query
 
 from ai_engine.repository.answer_schemas import RepositoryAnswer
@@ -38,6 +46,8 @@ class BugAnalysis:
     history: tuple[HistoryEvidence, ...]
 
     explanation: RepositoryAnswer | None
+
+    coverage: AdmissionCoverage | None = None
 
 
 
@@ -98,6 +108,7 @@ def build_localization_retrieval_query(report, result):
 class BugLocalizationService:
 
     MAX_FILES = 256
+    MAX_DISCOVERY_FILES = 1024
     MAX_SOURCE_BYTES = 8 * 1024 * 1024
     MAX_AST_NODES = 400_000
 
@@ -115,18 +126,42 @@ class BugLocalizationService:
         *,
         explain: bool = False,
         use_history: bool = True,
+        robust: bool = False,
     ) -> BugAnalysis:
 
+        if robust and (explain or use_history):
+            raise ValueError(
+                "Robust admission requires static analysis."
+            )
+
         scanner = RepositoryScanner(
-            max_files=self.MAX_FILES
+            max_files=(
+                self.MAX_DISCOVERY_FILES
+                if robust else self.MAX_FILES
+            )
         )
 
         inventory = scanner.scan(repository_path)
 
-        if inventory.total_size_bytes > self.MAX_SOURCE_BYTES:
+        if (
+            not robust
+            and inventory.total_size_bytes > self.MAX_SOURCE_BYTES
+        ):
 
             raise RepositoryLimitError(
                 "Repository source limit exceeded."
+            )
+
+        selected = inventory.files
+        excluded = ()
+        parse_skipped = []
+
+        if robust:
+            selected, excluded = select_source_files(
+                inventory.files,
+                report,
+                max_files=self.MAX_FILES,
+                max_bytes=self.MAX_SOURCE_BYTES,
             )
 
         reader = SourceReader()
@@ -140,7 +175,7 @@ class BugLocalizationService:
         size = 0
         nodes = 0
 
-        for file in inventory.files:
+        for file in selected:
 
             document = reader.read_file(
                 repository_path,
@@ -154,7 +189,18 @@ class BugLocalizationService:
                     "Repository source limit exceeded."
                 )
 
-            parsed = parser.parse(document)
+            try:
+                parsed = parser.parse(document)
+
+            except SourceParseError:
+                if not robust:
+                    raise
+
+                parse_skipped.append(
+                    file.relative_path
+                )
+
+                continue
 
             nodes += parsed.node_count
 
@@ -167,6 +213,25 @@ class BugLocalizationService:
             modules.append(parsed)
             symbol_indexes.append(
                 extractor.extract(parsed)
+            )
+
+        coverage = None
+
+        if robust:
+
+            if not documents:
+                raise SourceParseError(
+                    "No parseable source admitted."
+                )
+
+            coverage = AdmissionCoverage(
+                eligible_files=len(inventory.files),
+                admitted_files=len(selected),
+                indexed_files=len(documents),
+                parse_skipped=tuple(parse_skipped),
+                budget_excluded=excluded,
+                source_bytes=size,
+                ast_nodes=nodes,
             )
 
         graph = DependencyAnalyzer().build(modules)
@@ -248,5 +313,6 @@ class BugLocalizationService:
             return BugAnalysis(
                 localization=result,
                 history=history,
-                explanation=explanation
+                explanation=explanation,
+                coverage=coverage
             )

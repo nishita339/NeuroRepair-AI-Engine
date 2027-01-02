@@ -145,3 +145,37 @@ Use the same shell and token when stopping the service.
 - Restricted numeric behavioral verification.
 - Host networking is intended for trusted local development.
 - Base image and system packages are not immutable-pinned.
+
+## Independent Real-World Research Evaluation
+
+- 50 selected BugsInPy bugs across 10 Python projects.
+- 550 real-world localization strategy evaluations.
+- 30 independent holdout tasks.
+- 797 passing regression tests.
+- 42 synthetic repair tasks and 312 numeric examples.
+- 73.33% holdout file Top-1 accuracy for the proposed hybrid.
+- 0.8389 holdout file MRR@10 for the proposed hybrid.
+- Local Qwen 2.5 7B inference on NVIDIA RTX 4060.
+
+The original engine achieved 16.67% holdout file Top-1.
+The proposed hybrid achieved 73.33%. Test-guided lexical
+retrieval achieved the same Top-1 and a slightly higher
+MRR@10 of 0.8444.
+
+Function-level localization and large-repository support
+remain limitations. Real-world localization does not
+establish successful real-world patch repair.
+
+### Research artifacts
+
+- [Independent results and methodology](benchmarks/realworld_localization_holdout/README.md)
+- [Frozen protocol](benchmarks/realworld_localization_holdout/protocol.json)
+- [Statistical reproduction](benchmarks/realworld_localization_holdout/analyze_results.py)
+- [Development benchmark](benchmarks/realworld_localization_pilot/)
+
+Recompute the recorded metrics using:
+
+    python3 benchmarks/realworld_localization_holdout/analyze_results.py
+
+The optional bootstrap analysis requires NumPy 2.3.5
+and the --bootstrap command-line flag.

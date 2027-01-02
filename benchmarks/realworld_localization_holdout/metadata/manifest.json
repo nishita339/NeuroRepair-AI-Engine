@@ -1,0 +1,242 @@
+[
+  {
+    "task_id": "BIP-ansible-6",
+    "project": "ansible",
+    "repository_url": "https://github.com/ansible/ansible",
+    "buggy_commit_id": "90898132e456ee1993db99a1531379f1b98ee915",
+    "python_version": "3.6.9",
+    "test_reference": "test/units/galaxy/test_collection_install.py"
+  },
+  {
+    "task_id": "BIP-ansible-8",
+    "project": "ansible",
+    "repository_url": "https://github.com/ansible/ansible",
+    "buggy_commit_id": "81378b3e744cd0d13b33d18a4f8a38aeb8a6e97a",
+    "python_version": "3.6.9",
+    "test_reference": "test/units/plugins/shell/test_powershell.py"
+  },
+  {
+    "task_id": "BIP-ansible-10",
+    "project": "ansible",
+    "repository_url": "https://github.com/ansible/ansible",
+    "buggy_commit_id": "e368f788f71c338cd3f049d5d6bdc643a51c0514",
+    "python_version": "3.6.9",
+    "test_reference": "test/units/modules/system/test_pamd.py"
+  },
+  {
+    "task_id": "BIP-ansible-9",
+    "project": "ansible",
+    "repository_url": "https://github.com/ansible/ansible",
+    "buggy_commit_id": "9276dd2007a73172ed99ab5a56cded4298d3cd2b",
+    "python_version": "3.6.9",
+    "test_reference": "test/units/modules/packaging/os/test_redhat_subscription.py"
+  },
+  {
+    "task_id": "BIP-ansible-14",
+    "project": "ansible",
+    "repository_url": "https://github.com/ansible/ansible",
+    "buggy_commit_id": "a1ab093ddbd32f1002cbf6d6f184c7d0041d890d",
+    "python_version": "3.6.9",
+    "test_reference": "test/units/galaxy/test_api.py"
+  },
+  {
+    "task_id": "BIP-ansible-1",
+    "project": "ansible",
+    "repository_url": "https://github.com/ansible/ansible",
+    "buggy_commit_id": "25c5388fdec9e56517a93feb5e8d485680946c25",
+    "python_version": "3.6.9",
+    "test_reference": "test/units/galaxy/test_collection.py"
+  },
+  {
+    "task_id": "BIP-luigi-19",
+    "project": "luigi",
+    "repository_url": "https://github.com/spotify/luigi",
+    "buggy_commit_id": "3d2f75224c7649402927a5ef57558d8c3717cd94",
+    "python_version": "3.8.3",
+    "test_reference": "test/central_planner_test.py"
+  },
+  {
+    "task_id": "BIP-luigi-16",
+    "project": "luigi",
+    "repository_url": "https://github.com/spotify/luigi",
+    "buggy_commit_id": "e38392a1381dd8daee0f180f0ac7f651edb88e0c",
+    "python_version": "3.8.3",
+    "test_reference": "test/central_planner_test.py"
+  },
+  {
+    "task_id": "BIP-luigi-28",
+    "project": "luigi",
+    "repository_url": "https://github.com/spotify/luigi",
+    "buggy_commit_id": "e37cb0ea1d97e6340840128a68c8d59bd05c28c3",
+    "python_version": "3.8.3",
+    "test_reference": "test/contrib/hive_test.py"
+  },
+  {
+    "task_id": "BIP-luigi-10",
+    "project": "luigi",
+    "repository_url": "https://github.com/spotify/luigi",
+    "buggy_commit_id": "f538d1b3d473d542a19d508e5f7e0809b1dfe5ef",
+    "python_version": "3.8.3",
+    "test_reference": "test/scheduler_test.py"
+  },
+  {
+    "task_id": "BIP-luigi-2",
+    "project": "luigi",
+    "repository_url": "https://github.com/spotify/luigi",
+    "buggy_commit_id": "baa54c9f4f809692d62d4c3e4497161717c76550",
+    "python_version": "3.8.3",
+    "test_reference": "test/contrib/beam_dataflow_test.py"
+  },
+  {
+    "task_id": "BIP-luigi-23",
+    "project": "luigi",
+    "repository_url": "https://github.com/spotify/luigi",
+    "buggy_commit_id": "c707253572deb795a900c3e07d21eee591a55fca",
+    "python_version": "3.8.3",
+    "test_reference": "test/worker_external_task_test.py"
+  },
+  {
+    "task_id": "BIP-scrapy-31",
+    "project": "scrapy",
+    "repository_url": "https://github.com/scrapy/scrapy",
+    "buggy_commit_id": "5f02ef82e8560242eb34b336f385addfdef3211d",
+    "python_version": "3.8.3",
+    "test_reference": "tests/test_downloadermiddleware_cookies.py"
+  },
+  {
+    "task_id": "BIP-scrapy-16",
+    "project": "scrapy",
+    "repository_url": "https://github.com/scrapy/scrapy",
+    "buggy_commit_id": "73a5571c6044d5aea47b4f973e325c2f3d4e25dc",
+    "python_version": "3.8.3",
+    "test_reference": "tests/test_utils_url.py"
+  },
+  {
+    "task_id": "BIP-scrapy-27",
+    "project": "scrapy",
+    "repository_url": "https://github.com/scrapy/scrapy",
+    "buggy_commit_id": "280eab241680c93a763a3ef3a9ccd0c257259ca0",
+    "python_version": "3.8.3",
+    "test_reference": "tests/test_downloadermiddleware_redirect.py"
+  },
+  {
+    "task_id": "BIP-scrapy-10",
+    "project": "scrapy",
+    "repository_url": "https://github.com/scrapy/scrapy",
+    "buggy_commit_id": "6cc83c041eac36e7688dbd9c4c55487a43b622e0",
+    "python_version": "3.8.3",
+    "test_reference": "tests/test_downloadermiddleware_redirect.py"
+  },
+  {
+    "task_id": "BIP-scrapy-15",
+    "project": "scrapy",
+    "repository_url": "https://github.com/scrapy/scrapy",
+    "buggy_commit_id": "b7925e42202d79d2ba9d00b6aded3a451c92fe81",
+    "python_version": "3.8.3",
+    "test_reference": "tests/test_utils_url.py"
+  },
+  {
+    "task_id": "BIP-scrapy-36",
+    "project": "scrapy",
+    "repository_url": "https://github.com/scrapy/scrapy",
+    "buggy_commit_id": "cb8140a42a27ede87b0880372024f2f1804618b8",
+    "python_version": "3.8.3",
+    "test_reference": "tests/test_utils_misc/__init__.py"
+  },
+  {
+    "task_id": "BIP-tornado-15",
+    "project": "tornado",
+    "repository_url": "https://github.com/tornadoweb/tornado",
+    "buggy_commit_id": "fdfaf3dffa49479c7461050eacca07bc5ee8d207",
+    "python_version": "3.7.0",
+    "test_reference": "tornado/test/web_test.py"
+  },
+  {
+    "task_id": "BIP-tornado-2",
+    "project": "tornado",
+    "repository_url": "https://github.com/tornadoweb/tornado",
+    "buggy_commit_id": "2ca8821d006f6693f920a4b183a3a7c985a5c8ad",
+    "python_version": "3.7.0",
+    "test_reference": "tornado/test/httpclient_test.py"
+  },
+  {
+    "task_id": "BIP-tornado-8",
+    "project": "tornado",
+    "repository_url": "https://github.com/tornadoweb/tornado",
+    "buggy_commit_id": "34c43f4775971ab9b2b8ed43356f218add6387b2",
+    "python_version": "3.7.0",
+    "test_reference": "tornado/test/websocket_test.py"
+  },
+  {
+    "task_id": "BIP-tornado-1",
+    "project": "tornado",
+    "repository_url": "https://github.com/tornadoweb/tornado",
+    "buggy_commit_id": "6a5a0bfa370b6c0d3dbbf9589a560a98202d2baa",
+    "python_version": "3.7.0",
+    "test_reference": "tornado/test/websocket_test.py"
+  },
+  {
+    "task_id": "BIP-tornado-13",
+    "project": "tornado",
+    "repository_url": "https://github.com/tornadoweb/tornado",
+    "buggy_commit_id": "d7d9c467cda38f4c9352172ba7411edc29a85196",
+    "python_version": "3.7.0",
+    "test_reference": "tornado/test/http1connection_test.py"
+  },
+  {
+    "task_id": "BIP-tornado-16",
+    "project": "tornado",
+    "repository_url": "https://github.com/tornadoweb/tornado",
+    "buggy_commit_id": "b450ff270df0395ee80f4ee5896a92bfe7f9b6ae",
+    "python_version": "3.7.0",
+    "test_reference": "tornado/test/gen_test.py"
+  },
+  {
+    "task_id": "BIP-youtube-dl-41",
+    "project": "youtube-dl",
+    "repository_url": "https://github.com/ytdl-org/youtube-dl",
+    "buggy_commit_id": "81c2f20b5386d89a62dc27293654d75b77f47473",
+    "python_version": "3.7.4",
+    "test_reference": "test/test_utils.py"
+  },
+  {
+    "task_id": "BIP-youtube-dl-37",
+    "project": "youtube-dl",
+    "repository_url": "https://github.com/ytdl-org/youtube-dl",
+    "buggy_commit_id": "98b7cf1acefe398f792ca6ff4c5f84f1b7785fcb",
+    "python_version": "3.7.4",
+    "test_reference": "test/test_utils.py"
+  },
+  {
+    "task_id": "BIP-youtube-dl-43",
+    "project": "youtube-dl",
+    "repository_url": "https://github.com/ytdl-org/youtube-dl",
+    "buggy_commit_id": "cecaaf3f58ad9f544dbb79af1e565d9353fa2b2d",
+    "python_version": "3.7.4",
+    "test_reference": "test/test_utils.py"
+  },
+  {
+    "task_id": "BIP-youtube-dl-31",
+    "project": "youtube-dl",
+    "repository_url": "https://github.com/ytdl-org/youtube-dl",
+    "buggy_commit_id": "ab07963b5cc79812c6fb7e4f9e363533d8123830",
+    "python_version": "3.7.4",
+    "test_reference": "test/test_utils.py"
+  },
+  {
+    "task_id": "BIP-youtube-dl-17",
+    "project": "youtube-dl",
+    "repository_url": "https://github.com/ytdl-org/youtube-dl",
+    "buggy_commit_id": "4bf22f7a1014c55e3358b5a419945071b152eafc",
+    "python_version": "3.7.4",
+    "test_reference": "test/test_utils.py"
+  },
+  {
+    "task_id": "BIP-youtube-dl-34",
+    "project": "youtube-dl",
+    "repository_url": "https://github.com/ytdl-org/youtube-dl",
+    "buggy_commit_id": "07e764439a1cdd3a3b95fbf21acc6a517c6a889e",
+    "python_version": "3.7.4",
+    "test_reference": "test/test_utils.py"
+  }
+]
